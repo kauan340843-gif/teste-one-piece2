@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "DND",
+  "DND",
+  " S "
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:netherite_ingot"
+  },
+  "D": {
+   "item": "maresindomitos:dobrao"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "maresindomitos:presa_do_abismo",
+  "count": 1
+ }
+}

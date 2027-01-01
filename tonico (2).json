@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "D",
+  "A",
+  "B"
+ ],
+ "key": {
+  "D": {
+   "item": "maresindomitos:dobrao"
+  },
+  "A": {
+   "item": "minecraft:apple"
+  },
+  "B": {
+   "item": "minecraft:glass_bottle"
+  }
+ },
+ "result": {
+  "id": "maresindomitos:tonico",
+  "count": 1
+ }
+}

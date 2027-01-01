@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "DG",
+  "DG",
+  " S"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:diamond"
+  },
+  "D": {
+   "item": "maresindomitos:dobrao"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "maresindomitos:lamina_rubra",
+  "count": 1
+ }
+}
