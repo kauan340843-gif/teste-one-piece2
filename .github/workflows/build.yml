@@ -10,7 +10,9 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - run: unzip -oq mares*.zip
+      - run: |
+          ls -la
+          unzip -oq "$(ls *.zip | sort | tail -n 1)"
       - run: bash gradlew build --stacktrace
         working-directory: mares_indomitos
       - uses: actions/upload-artifact@v6
